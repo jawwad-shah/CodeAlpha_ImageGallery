@@ -1,5 +1,5 @@
 /*    CONFIG */
-const API_KEY = 'tTjTxJWSS7jeiULg12RjXj2ek1khCTpRX71sWkKF8xfbUc3XrmHgGlSe';
+const API_KEY = 'YOUR_API_KEY';
  
 const gallery = document.getElementById('gallery');
 const loader = document.getElementById('loader');
